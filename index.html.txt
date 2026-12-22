@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Loading Study...</title>
+  <script>
+    const form1x = "https://docs.google.com/forms/d/e/1FAIpQLSdk4PGlQrE6vO2GO_3tnHIU_JLfIoB_u8sD_c0Us6gVx1rJsA/formResponse";
+    const form2x = "https://forms.gle/N9q8AKHDjLV6Lznz9";
+    const target = Math.random() < 0.5 ? form1x : form2x;
+    window.location.replace(target);
+  </script>
+</head>
+<body>
+  <p>Redirecting you to the study... <a id="fallback" href="#">Click here if not redirected</a>.</p>
+  <script>
+    document.getElementById("fallback").href = target;
+  </script>
+</body>
+</html>
